@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx vite *)",
+      "Bash(awk 'NR==66,NR==392' src/TradingCommandCenter.jsx)",
+      "Read(//Users/nielsreijnen/.claude/**)",
+      "Bash(ipconfig getifaddr *)",
+      "Bash(python3 -c \"import reportlab; print\\(reportlab.Version\\)\")",
+      "Bash(python3 -c \"import reportlab; from reportlab.pdfbase import pdfmetrics; from reportlab.pdfbase.ttfonts import TTFont; TTFont\\('Georgia', '/System/Library/Fonts/Supplemental/Georgia.ttf'\\); print\\('fonts ok'\\)\")",
+      "Bash(python3 /tmp/generate_ebook.py)",
+      "Read(//Users/nielsreijnen/Desktop/**)",
+      "Bash(python3 -c \"from pypdf import PdfReader; r = PdfReader\\('/Users/nielsreijnen/Desktop/NASDAQ-Strategieen.pdf'\\); print\\(f'Pages: {len\\(r.pages\\)}'\\)\")",
+      "Bash(xattr -l ~/Documents/axiom-terminal)",
+      "Bash(npm run *)",
+      "Bash(npm install *)",
+      "Bash(npm test *)",
+      "Bash(awk 'NR==1729,NR==1900' /Users/nielsreijnen/Documents/axiom-terminal/src/TradingCommandCenter.jsx)",
+      "Bash(awk 'NR==1110,NR==1245' /Users/nielsreijnen/Documents/axiom-terminal/src/TradingCommandCenter.jsx)"
+    ]
+  }
+}
